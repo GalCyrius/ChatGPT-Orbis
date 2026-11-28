@@ -1,4 +1,4 @@
-##THIS PROJECT IS NOT DEVELOPPED ANYMORE - I HAVE TURNED INTO NEW THINGS- BUT THE BASE IS STILL A GOOD START FOR THOOSE WHO WONDER TO LAUNCH THEIR OWN CHAT GPT.
+## THIS PROJECT IS NO LONGER UNDER DEVELOPMENT – I HAVE MOVED ON TO NEW PROJECTS. HOWEVER, THE FOUNDATION IS STILL A GOOD STARTING POINT FOR THOSE WHO ARE INTERESTED IN BUILDING AND LAUNCHING THEIR OWN CHATGPT.
 
 **IMPORTANT POINT:** If you check the date of the code update, you will see that the entire project was already working as a ChatGPT-like system before ChatGPT was officially made available to the public. This means that, using only my own knowledge and skills, I was able to develop and release a ChatGPT-like solution for my company.
 
