@@ -1,3 +1,11 @@
+##THIS PROJECT IS NOT DEVELOPPED ANYMORE - I HAVE TURNED INTO NEW THINGS- BUT THE BASE IS STILL A GOOD START FOR THOOSE WHO WONDER TO LAUNCH THEIR OWN CHAT GPT.
+
+**IMPORTANT POINT:** If you check the date of the code update, you will see that the entire project was already working as a ChatGPT-like system before ChatGPT was officially made available to the public. This means that, using only my own knowledge and skills, I was able to develop and release a ChatGPT-like solution for my company.
+
+Of course, to protect my copyright, I did not publish the entire codebase in this repository. The most important part of the code is sealed and kept by my lawyer.
+
+However, this does not mean that you cannot try to build it yourself using the parts of the code available in this repository.
+
 # chatgpt_orbis
 
 A new Flutter project.
